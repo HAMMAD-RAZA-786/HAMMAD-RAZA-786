@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**HAMMAD-RAZA-786/HAMMAD-RAZA-786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineer with a strong interest in Python development, backend systems, and intelligent automation.
 
-Here are some ideas to get you started:
+I enjoy building practical software solutions, exploring new technologies, and turning ideas into functional applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include backend development, AI-powered applications, automation tools, application development, and game development.
+
+Most of my work focuses on writing clean, maintainable code and creating software that solves real-world problems.
+
+### Tech Stack
+
+Python • APIs • Backend Development • Automation • AI Integration • Git • GitHub
+
+**Currently Focused On**
+
+Building reliable software systems, backend services, intelligent automation tools, and AI-driven applications.
